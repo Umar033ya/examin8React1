@@ -1,0 +1,114 @@
+main{
+    margin-top: 200px;
+}
+.items h2{
+font-weight: 400;
+font-style: Regular;
+font-size: 28px;
+line-height: 26px;
+letter-spacing: 0%;
+text-align: center;
+color: #000000;
+}
+.items button{
+font-weight: 500;
+font-style: Medium;
+font-size: 20px;
+line-height: 24px;
+letter-spacing: 0%;
+color: #000000;
+padding: 16px 30px;
+border-radius: 5px;
+border: 1px solid #00000080;
+}
+.items button:hover{
+    cursor: pointer;
+    color: #BF00FF;
+    border: 1px solid #BF00FF;
+    transition: transform 0.6s ease, color 0.6s ease;
+}
+.items{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.card img{
+    width: 300px;
+height: 260px;
+}
+.card p:nth-child(1){
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+line-height: 18px;
+letter-spacing: 0%;
+text-align: center;
+color: white;
+background-color: #DB4444;
+padding: 5px 8px;
+border-radius: 5px;
+width: 50px;
+transform: translateY(35px);
+}
+.card button{
+font-weight: 400;
+font-style: Regular;
+font-size: 17px;
+line-height: 18px;
+letter-spacing: 0%;
+color: #FFFFFF;
+background-color: #000000;
+width: 300px;
+text-align: center;
+padding: 10px 0px;
+border: none;
+cursor: pointer;
+}
+.card button:hover{
+    background-color: #FFFFFF;
+    color: #BF00FF;
+    border: 2px solid #BF00FF;
+    transition: transform 0.6s ease, color 0.6s ease;
+}
+.card h3{
+font-weight: 500;
+font-style: Medium;
+font-size: 20px;
+color: #000000;
+line-height: 24px;
+letter-spacing: 0%;
+width: 300px;
+}
+.card p:nth-child(2){
+font-weight: 600;
+font-style: SemiBold;
+font-size: 16px;
+color: #000000;
+line-height: 21px;
+letter-spacing: 0%;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    row-gap: 5px;
+    width: 300px;
+    border: none;
+    border-radius: 30px;
+    padding: 5px 10px;
+
+}
+.card:hover{
+    border: 2px solid #BF00FF;
+    transition: transform 0.6s ease, color 0.6s ease;
+    box-shadow: 0 4px 20px rgba(191, 0, 255, 0.6);
+    cursor: pointer;
+}
+.products{
+    margin-top: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 80px;
+    justify-content: center;
+}
